@@ -1,0 +1,24 @@
+# .NET
+backend/**/bin/
+backend/**/obj/
+backend/**/*.user
+backend/**/.vs/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+.idea/
+
+# Env
+frontend/.env
+
+# OS
+Thumbs.db
+.DS_Store
